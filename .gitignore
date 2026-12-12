@@ -1,0 +1,8 @@
+# Runtime / user-local files (never commit)
+settings.json
+.hajihami_index.json
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
