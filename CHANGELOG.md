@@ -1,26 +1,29 @@
 # 更新日志 / Changelog
 
-## v1.7.0 (2026-12-11) — 里程碑突破性更新 / Landmark Update
-- **新增「获取更多哈基米音乐」游戏内曲库检索与一键下载**：
-  - 实时接入哈基站（哈基哈米社区曲库 / `hajihami.com`），支持歌名 / 原曲 / UP 主 / 风格搜索、热门播放榜 / 最新发布 / 综合评分 / 随机逛逛排序、热门快捷标签，以及直接粘贴 B 站 BV 号直下；
-  - Windows 10/11 零外置依赖静默转码高品质 MP3 并保存到专属 `music/` 目录（非 Windows 自动回落 `ffmpeg`），支持弹窗内当场试听与删除，免重启即时生效。
-- **完整适配《杀戮尖塔 2》`v0.115.0`**：
-  - 迁移三音律集齐检测至新版 `MelodyCmd.AllMelodiesCompletion` API，修复 `v0.115.0` 移除旧方法导致的兼容问题，并原生支持回合内旋律重置后的多次三音律触发；
-  - 补齐通用旋律悬浮提示 `MELODY.description` 的文本替换；
-  - 校验全部 14 处补丁挂点与 11 张绑定卡牌。
+## v1.7.3
+- 播放时暂时静音原版音乐和环境音，保留战斗及界面音效。停歌后恢复最新音量。精简中英文设置页。
+- Custom music temporarily mutes game music and ambience. Combat and UI sounds stay on. Stopping restores current levels. Simplified both settings languages.
 
-## v1.6.1 (2026-12-09)
-- 放开所有卡牌音效与事件音效的下拉框可选范围：可自由互选 `audio/` 目录内的全部非音律音效（如将「三种音律集齐」改为曼波），音律与背景音乐保持独立。
-- 新增对 **More Fool Animations（更多愚者动画）** 的 BGM 兼容修复，防止打出休止符等卡牌动画后原版 BGM 意外叠播。
+## v1.7.2
+- 个人曲库独立保存，迁移旧曲目和索引，重名保留两份。新增可选音量均衡，保留立体声，支持常见 5.1 / 7.1 AAC 转双声道。
+- Personal tracks and their index now live outside the mod. Imports keep conflicting files. Added optional volume normalization, stereo preservation and 5.1 / 7.1 AAC downmixing.
 
-## v1.6.0 (2026-12-03)
-- 设置页新增 **Simple Chinese / English** 顶部实时双语切换。
-- 新增 **局内迷你哈基米音乐播放器**（右上角可折叠暗金音符胶囊，支持随机播放 / 停止 / 下拉选歌 / 跨战斗自动联播 / 拖动定位）与设置页 **「打开音乐文件夹」** 一键入口。
-- 为「基米（`CHO_KI`）」新增独立音量滑块（默认 50% 防爆音惊吓），修复自动打出与尾帧残留杂音问题。
-- 扩充内置哈基米曲库至 8 首经典曲目。
+## v1.7.1
+- 改用纯 C# 将 AAC 转成 OGG，继续支持 MP3。可复制音乐文件夹路径，无需运行外部程序。
+- In-game AAC to OGG conversion now uses C#. MP3 playback remains available. Copy the music folder path without launching external programs.
 
-## v1.5.0 (2026-11-30)
-- 新增「乐观（`OPTIMISM`）」与「喜悦之拳（`PUNCH_OF_JOY`）」专属音效。
-- 新增「曲中意（`MOTIF`）」完整「哈 → 基 → 米」顺序连播音效机制。
-- 新增「摇篮曲（`LULLABY`）」与「失落鲁特琴（`LOST_LUTE`）」战斗 BGM 替换及随机联播。
-- 补齐「调音」「歌之道」「暴力和弦」及对应能力状态栏的文本替换，修复单音律候选前缀过滤问题。
+## v1.7.0
+- 新增游戏内搜索、下载、试听和删除。适配游戏 v0.115.0，修复三音律重复触发检测，补齐旋律提示。
+- Added music search, download, preview and deletion. Updated Melody triggers and tooltips for game v0.115.0.
+
+## v1.6.1
+- 卡牌和事件可互选音效。修复与 More Fool Animations 同用时的背景音乐叠播。
+- Shared the sound selection across cards and events. Fixed overlapping music with More Fool Animations.
+
+## v1.6.0
+- 新增中英文设置、局内迷你播放器和「基米」独立音量。内置曲目扩充至 8 首。
+- Added bilingual settings, an in-run player and a separate Cho Ki volume control. Expanded the bundled library to eight tracks.
+
+## v1.5.0
+- 新增乐观、喜悦之拳、曲中意连播、摇篮曲与失落鲁特琴背景音乐，补齐音律文本替换。
+- Added Optimism and Punch of Joy sounds, the Motif sequence and music for Lullaby and Lost Lute. Extended Melody text replacements.
