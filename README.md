@@ -1,5 +1,7 @@
 # 愚者音效和卡牌替换 · Fool Syllable Replace
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 **[下载最新版 / Download latest ZIP](https://github.com/205053kyz/sts2-fool-syllable-replace/releases/latest/download/FoolSyllableReplace.zip)** · [版本记录 / Releases](https://github.com/205053kyz/sts2-fool-syllable-replace/releases/latest) · [Steam 创意工坊 / Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3843957561)
 
 Slay the Spire 2 v0.115.0 · [RitsuLib](https://steamcommunity.com/sharedfiles/filedetails/?id=3747602295) ≥ 0.6.15
@@ -26,7 +28,7 @@ Replace the Fool’s Wah, Cho and Ki with Ha, Ki and Mi. Customize card sounds a
 
 The first launch imports remaining personal tracks. Add MP3, OGG or 16-bit PCM WAV files to your personal library. Restore missing tracks from backup, renaming conflicts.
 
-[更新日志 / Changelog](CHANGELOG.md) · [详细说明 / Guide](FoolSyllableReplace/README.md) · [第三方许可 / Licenses](FoolSyllableReplace/THIRD_PARTY_NOTICES.txt)
+[更新日志 / Changelog](CHANGELOG.md) · [详细说明 / Guide](FoolSyllableReplace/README.md) · [许可证 / License (MITNC-1.0)](LICENSE) · [第三方许可 / Third-Party Notices](FoolSyllableReplace/THIRD_PARTY_NOTICES.txt)
 
 曲库 / Catalog · [哈基站](https://hajihami.com) · 仅供个人非商业使用 / Personal, noncommercial use only
 
