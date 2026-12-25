@@ -14,7 +14,7 @@ Slay the Spire 2 v0.115.0 · [RitsuLib](https://steamcommunity.com/sharedfiles/f
 
 1. 安装并启用 RitsuLib。升级前将旧版 `music` 文件夹连同下载索引备份到游戏和工坊目录之外。
 2. 解压 ZIP，将 `FoolSyllableReplace` 合并到游戏的 `mods` 目录，保留原文件夹。手动版和工坊版只启用一个。
-3. 打开「Mod设置 (RitsuLib)」→「愚者音效和卡牌替换」。在「背景音乐」里搜索歌曲或复制个人曲库路径。
+3. 打开「Mod设置 (RitsuLib)」→「愚者音效和卡牌替换」。在「背景音乐」里按风格搜歌，或点「管理音乐」试听、移除及恢复内置音乐。
 
 首次启动会复制旧目录中仍在的个人曲目。以后请把 MP3、OGG 或 16 位 PCM WAV 放入个人曲库。缺歌时从备份补回，同名请另存。
 
@@ -24,7 +24,7 @@ Replace the Fool’s Wah, Cho and Ki with Ha, Ki and Mi. Customize card sounds a
 
 1. Enable RitsuLib. Before upgrading, back up the old `music` folder and its download index outside the game and Workshop directories.
 2. Extract the ZIP and merge `FoolSyllableReplace` into the game’s `mods` folder. Keep the old folder in place. Enable only one copy of the mod.
-3. In Mod Settings (RitsuLib) → Fool Syllable Replace → Music, search for tracks or copy your personal library path.
+3. In Mod Settings (RitsuLib) → Fool Syllable Replace → Music, filter by style or use Manage Music to preview, remove and restore built-in tracks.
 
 The first launch imports remaining personal tracks. Add MP3, OGG or 16-bit PCM WAV files to your personal library. Restore missing tracks from backup, renaming conflicts.
 

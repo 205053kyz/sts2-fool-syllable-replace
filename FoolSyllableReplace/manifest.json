@@ -3,7 +3,7 @@
   "name": "愚者音效和卡牌替换 / Fool Syllable Replace",
   "author": "kwjlycshd",
   "description": "愚者三音律「哇 啾 叽」→「哈 基 米」（卡名、描述与能力提示）+ 音效替换；适配 STS2 v0.115.0，内置 100% 纯 C# 零外部进程「获取更多哈基米音乐」曲库检索与一键下载、局内迷你音乐播放器、曲中意完整哈基米连播，设置页支持 Simple Chinese / English 实时切换。",
-  "version": "1.7.3",
+  "version": "1.7.9",
   "has_dll": true,
   "has_pck": false,
   "extra_dlls": [
